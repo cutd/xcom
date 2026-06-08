@@ -1,0 +1,128 @@
+{
+  "theme_name": "AI Power Grid",
+  "thesis": "AI data center growth increases demand for power equipment, cooling, grid hardware, and energy infrastructure.",
+  "disclaimer": "Sample data only for MVP pipeline validation; not investment advice.",
+  "chain_segments": ["Grid equipment", "Backup power", "Liquid cooling", "Power semiconductors", "Thermal components"],
+  "evidence": [
+    {
+      "url": "https://example.com/ai-power-grid-demand",
+      "title": "Sample evidence: AI data centers increase power demand",
+      "source_type": "sample",
+      "confidence": 0.7,
+      "published_at": "2026-01-15",
+      "captured_at": "2026-06-05T00:00:00Z",
+      "quote": "Sample evidence used for MVP pipeline validation."
+    },
+    {
+      "url": "https://example.com/liquid-cooling-components",
+      "title": "Sample evidence: liquid cooling component bottlenecks",
+      "source_type": "sample",
+      "confidence": 0.65,
+      "published_at": "2026-02-10",
+      "captured_at": "2026-06-05T00:00:00Z",
+      "quote": "Sample evidence used for product strength validation."
+    }
+  ],
+  "companies": [
+    {
+      "name": "Sample Grid Components",
+      "ticker": "SGC",
+      "market": "US",
+      "country": "United States",
+      "segment": "Grid equipment",
+      "thesis": "Small-cap supplier with exposure to grid upgrade components.",
+      "value_mispricing_thesis": "Current market cap reflects legacy electrical components more than AI grid demand optionality.",
+      "product_strength": "Niche products with utility customer validation.",
+      "risks": ["Sample data", "Customer concentration"],
+      "evidence_urls": ["https://example.com/ai-power-grid-demand"],
+      "score": {
+        "market_neglect": 86,
+        "value_mispricing": 88,
+        "product_company_strength": 78,
+        "chain_criticality": 72,
+        "earnings_elasticity": 68,
+        "risk_penalty": 9
+      }
+    },
+    {
+      "name": "Sample Thermal Systems",
+      "ticker": "STS",
+      "market": "JP",
+      "country": "Japan",
+      "segment": "Liquid cooling",
+      "thesis": "Thermal component supplier tied to high-density data center cooling needs.",
+      "value_mispricing_thesis": "Market still values the company as an industrial parts vendor despite a possible AI cooling mix shift.",
+      "product_strength": "Precision thermal products with reliability requirements and customer qualification barriers.",
+      "risks": ["Sample data", "AI revenue share not proven"],
+      "evidence_urls": ["https://example.com/liquid-cooling-components"],
+      "score": {
+        "market_neglect": 82,
+        "value_mispricing": 84,
+        "product_company_strength": 86,
+        "chain_criticality": 76,
+        "earnings_elasticity": 64,
+        "risk_penalty": 8
+      }
+    },
+    {
+      "name": "Sample Backup Power",
+      "ticker": "SBP",
+      "market": "HK",
+      "country": "China",
+      "segment": "Backup power",
+      "thesis": "Backup power supplier with optionality from data center reliability requirements.",
+      "value_mispricing_thesis": "Legacy power business masks potential demand from AI infrastructure customers.",
+      "product_strength": "Integrated power products with service and maintenance capability.",
+      "risks": ["Sample data", "Margin pressure"],
+      "evidence_urls": ["https://example.com/ai-power-grid-demand"],
+      "score": {
+        "market_neglect": 78,
+        "value_mispricing": 80,
+        "product_company_strength": 74,
+        "chain_criticality": 70,
+        "earnings_elasticity": 72,
+        "risk_penalty": 10
+      }
+    },
+    {
+      "name": "Sample Power Semis",
+      "ticker": "SPS",
+      "market": "EU",
+      "country": "Germany",
+      "segment": "Power semiconductors",
+      "thesis": "Power semiconductor vendor exposed to efficiency upgrades in data center power systems.",
+      "value_mispricing_thesis": "Current valuation reflects cyclical semiconductor weakness more than AI power efficiency demand.",
+      "product_strength": "Power device portfolio with industrial qualification history.",
+      "risks": ["Sample data", "Cyclical inventory risk"],
+      "evidence_urls": ["https://example.com/ai-power-grid-demand"],
+      "score": {
+        "market_neglect": 72,
+        "value_mispricing": 75,
+        "product_company_strength": 80,
+        "chain_criticality": 73,
+        "earnings_elasticity": 66,
+        "risk_penalty": 11
+      }
+    },
+    {
+      "name": "Sample Utility Services",
+      "ticker": "SUS",
+      "market": "US",
+      "country": "United States",
+      "segment": "Grid services",
+      "thesis": "Service provider supporting grid upgrades and data center interconnection work.",
+      "value_mispricing_thesis": "The market may not fully assign value to AI-driven grid service backlog growth.",
+      "product_strength": "Operational footprint and service crews create delivery capacity.",
+      "risks": ["Sample data", "Labor availability"],
+      "evidence_urls": ["https://example.com/ai-power-grid-demand"],
+      "score": {
+        "market_neglect": 65,
+        "value_mispricing": 70,
+        "product_company_strength": 68,
+        "chain_criticality": 62,
+        "earnings_elasticity": 60,
+        "risk_penalty": 7
+      }
+    }
+  ]
+}

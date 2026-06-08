@@ -1,0 +1,88 @@
+{
+  "theme_name": "Robotics Actuators",
+  "thesis": "Sample theme for validating robotics actuator industry-chain discovery across motors, reducers, sensors, and integrated motion modules.",
+  "disclaimer": "Sample data only for MVP pipeline validation; not investment advice.",
+  "chain_segments": ["Precision reducers", "Servo motors", "Force sensors", "Motion controllers"],
+  "evidence": [
+    {
+      "url": "https://example.com/robotics-actuator-demand",
+      "title": "Sample evidence: robotics actuator demand expands with automation pilots",
+      "source_type": "sample",
+      "confidence": 0.66,
+      "published_at": "2026-03-01",
+      "captured_at": "2026-06-05T00:00:00Z",
+      "quote": "Sample evidence used to validate actuator chain mapping."
+    },
+    {
+      "url": "https://example.com/precision-reducer-constraints",
+      "title": "Sample evidence: precision reducer qualification remains a bottleneck",
+      "source_type": "sample",
+      "confidence": 0.62,
+      "published_at": "2026-03-18",
+      "captured_at": "2026-06-05T00:00:00Z",
+      "quote": "Sample evidence used for MVP product-strength validation."
+    }
+  ],
+  "companies": [
+    {
+      "name": "Sample Motion Modules",
+      "ticker": "SMM",
+      "market": "US",
+      "country": "United States",
+      "segment": "Integrated motion modules",
+      "thesis": "Sample supplier exposed to actuator module integration for pilot robotics programs.",
+      "value_mispricing_thesis": "Sample valuation narrative frames the company as a legacy motion vendor rather than a robotics module participant.",
+      "product_strength": "Sample product portfolio combines motors, drive electronics, and assembly know-how.",
+      "risks": ["Sample data", "Customer qualification timing"],
+      "evidence_urls": ["https://example.com/robotics-actuator-demand"],
+      "score": {
+        "market_neglect": 84,
+        "value_mispricing": 82,
+        "product_company_strength": 80,
+        "chain_criticality": 78,
+        "earnings_elasticity": 68,
+        "risk_penalty": 9
+      }
+    },
+    {
+      "name": "Sample Reducer Works",
+      "ticker": "SRW",
+      "market": "JP",
+      "country": "Japan",
+      "segment": "Precision reducers",
+      "thesis": "Sample reducer maker used to validate bottleneck scoring in robotics joints.",
+      "value_mispricing_thesis": "Sample narrative assumes the market underweights small-batch robotics qualification optionality.",
+      "product_strength": "Sample capabilities include precision machining and reliability testing.",
+      "risks": ["Sample data", "Yield improvement risk"],
+      "evidence_urls": ["https://example.com/precision-reducer-constraints"],
+      "score": {
+        "market_neglect": 80,
+        "value_mispricing": 81,
+        "product_company_strength": 84,
+        "chain_criticality": 82,
+        "earnings_elasticity": 63,
+        "risk_penalty": 10
+      }
+    },
+    {
+      "name": "Sample Sensor Actuation",
+      "ticker": "SSA",
+      "market": "EU",
+      "country": "Germany",
+      "segment": "Force sensors",
+      "thesis": "Sample sensor vendor included to test actuator feedback-loop coverage.",
+      "value_mispricing_thesis": "Sample narrative separates industrial sensor cyclicality from robotics force-control optionality.",
+      "product_strength": "Sample force-sensing products with industrial validation history.",
+      "risks": ["Sample data", "Design-win uncertainty"],
+      "evidence_urls": ["https://example.com/robotics-actuator-demand"],
+      "score": {
+        "market_neglect": 76,
+        "value_mispricing": 78,
+        "product_company_strength": 79,
+        "chain_criticality": 74,
+        "earnings_elasticity": 61,
+        "risk_penalty": 8
+      }
+    }
+  ]
+}

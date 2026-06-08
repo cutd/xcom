@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>{{ report.theme_name }} - XIndustry</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; margin: 40px; background: #f8fafc; color: #0f172a; }
+    .card { background: white; border: 1px solid #e2e8f0; border-radius: 14px; padding: 18px; margin: 16px 0; }
+    .disclaimer { border-color: #f59e0b; background: #fffbeb; }
+    .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+    .score { font-size: 28px; font-weight: 700; color: #0f766e; }
+    .muted { color: #64748b; }
+    .pill { display: inline-block; background: #e0f2fe; border-radius: 999px; color: #075985; margin: 4px 6px 4px 0; padding: 4px 10px; }
+    a { color: #0369a1; }
+  </style>
+</head>
+<body>
+  <h1>{{ report.theme_name }}</h1>
+  <section class="card disclaimer">
+    <strong>Disclaimer:</strong> Sample data only for MVP pipeline validation; not investment advice.
+  </section>
+  <section class="card">
+    <h2>Report Overview</h2>
+    <p>{{ report.thesis }}</p>
+    <p class="muted">Companies reviewed: {{ report.companies | length }} · Evidence sources: {{ report.evidence | length }} · Displaying Top {{ top_companies | length }}</p>
+    {% for segment in report.chain_segments %}
+    <span class="pill">{{ segment }}</span>
+    {% endfor %}
+  </section>
+  <h2>核心公司 Top {{ top_companies | length }}</h2>
+  {% for company in top_companies %}
+  <section class="card">
+    <h3>{{ company.name }} <span class="muted">{{ company.ticker }}</span></h3>
+    <div class="score">Tenbagger Conviction Score: {{ company.score.total if company.score else 0 }}</div>
+    <p><strong>链路环节：</strong>{{ company.segment }}</p>
+    <p><strong>价值错配：</strong>{{ company.value_mispricing_thesis }}</p>
+    <p><strong>产品和公司能力：</strong>{{ company.product_strength }}</p>
+    <p><strong>风险：</strong>{{ company.risks | join("；") }}</p>
+  </section>
+  {% endfor %}
+  <section class="card">
+    <h2>Evidence Details</h2>
+    {% for evidence in report.evidence %}
+    <article>
+      <h3>{{ evidence.title }}</h3>
+      <p><strong>URL:</strong> <a href="{{ evidence.url }}">{{ evidence.url }}</a></p>
+      <p><strong>Source Type:</strong> {{ evidence.source_type }} · <strong>Confidence:</strong> {{ evidence.confidence }}</p>
+      <p><strong>Quote:</strong> {{ evidence.quote or "No quote provided." }}</p>
+    </article>
+    {% else %}
+    <p>No evidence provided.</p>
+    {% endfor %}
+  </section>
+  <section class="card">
+    <h2>Watchlist / Follow-up Questions</h2>
+    <ul>
+      <li>Which sample evidence should be refreshed before replacing this MVP seed with real data?</li>
+      <li>What customer, product, or revenue signals would validate each company thesis?</li>
+      <li>Which risks could invalidate the sample chain-criticality assumptions?</li>
+    </ul>
+  </section>
+</body>
+</html>

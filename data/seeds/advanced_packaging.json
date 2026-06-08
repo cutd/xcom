@@ -1,0 +1,88 @@
+{
+  "theme_name": "Advanced Packaging",
+  "thesis": "Sample theme for validating advanced semiconductor packaging discovery across substrates, thermal interfaces, inspection, and assembly equipment.",
+  "disclaimer": "Sample data only for MVP pipeline validation; not investment advice.",
+  "chain_segments": ["Advanced substrates", "Thermal interfaces", "Packaging inspection", "Assembly equipment"],
+  "evidence": [
+    {
+      "url": "https://example.com/advanced-packaging-capacity",
+      "title": "Sample evidence: advanced packaging capacity planning highlights substrate needs",
+      "source_type": "sample",
+      "confidence": 0.68,
+      "published_at": "2026-04-04",
+      "captured_at": "2026-06-05T00:00:00Z",
+      "quote": "Sample evidence used to validate packaging chain segmentation."
+    },
+    {
+      "url": "https://example.com/packaging-thermal-materials",
+      "title": "Sample evidence: thermal materials matter for dense packages",
+      "source_type": "sample",
+      "confidence": 0.64,
+      "published_at": "2026-04-21",
+      "captured_at": "2026-06-05T00:00:00Z",
+      "quote": "Sample evidence used for MVP evidence-detail rendering."
+    }
+  ],
+  "companies": [
+    {
+      "name": "Sample Substrate Materials",
+      "ticker": "SSM",
+      "market": "TW",
+      "country": "Taiwan",
+      "segment": "Advanced substrates",
+      "thesis": "Sample substrate supplier included to test chain-critical scoring for packaging capacity.",
+      "value_mispricing_thesis": "Sample narrative frames possible under-recognition of advanced substrate mix exposure.",
+      "product_strength": "Sample capabilities include high-layer-count substrate process control.",
+      "risks": ["Sample data", "Capacity ramp risk"],
+      "evidence_urls": ["https://example.com/advanced-packaging-capacity"],
+      "score": {
+        "market_neglect": 83,
+        "value_mispricing": 82,
+        "product_company_strength": 85,
+        "chain_criticality": 84,
+        "earnings_elasticity": 66,
+        "risk_penalty": 11
+      }
+    },
+    {
+      "name": "Sample Thermal Interface",
+      "ticker": "STI",
+      "market": "KR",
+      "country": "South Korea",
+      "segment": "Thermal interfaces",
+      "thesis": "Sample thermal material company used to validate dense-package thermal bottleneck coverage.",
+      "value_mispricing_thesis": "Sample narrative assumes the market classifies the company as a commodity material supplier.",
+      "product_strength": "Sample products address heat transfer and reliability requirements.",
+      "risks": ["Sample data", "Specification-change risk"],
+      "evidence_urls": ["https://example.com/packaging-thermal-materials"],
+      "score": {
+        "market_neglect": 79,
+        "value_mispricing": 80,
+        "product_company_strength": 82,
+        "chain_criticality": 77,
+        "earnings_elasticity": 62,
+        "risk_penalty": 9
+      }
+    },
+    {
+      "name": "Sample Package Inspection",
+      "ticker": "SPI",
+      "market": "US",
+      "country": "United States",
+      "segment": "Packaging inspection",
+      "thesis": "Sample inspection vendor included to test quality-control node discovery.",
+      "value_mispricing_thesis": "Sample narrative separates general inspection cyclicality from advanced packaging process-control optionality.",
+      "product_strength": "Sample inspection tools support defect detection and yield learning.",
+      "risks": ["Sample data", "Tool adoption timing"],
+      "evidence_urls": ["https://example.com/advanced-packaging-capacity"],
+      "score": {
+        "market_neglect": 75,
+        "value_mispricing": 77,
+        "product_company_strength": 80,
+        "chain_criticality": 73,
+        "earnings_elasticity": 60,
+        "risk_penalty": 8
+      }
+    }
+  ]
+}
