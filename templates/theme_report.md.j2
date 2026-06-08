@@ -1,0 +1,48 @@
+# {{ report.theme_name }}
+
+> Sample data only for MVP pipeline validation; not investment advice.
+
+## 一页结论
+
+{{ report.thesis }}
+
+## 产业链拆解
+
+{% for segment in report.chain_segments %}
+- {{ segment }}
+{% endfor %}
+
+## Top core companies (Top {{ top_companies | length }})
+
+| 公司 | Ticker | 市场 | 环节 | Tenbagger Conviction Score |
+| --- | --- | --- | --- | --- |
+{% for company in top_companies %}
+| {{ company.name }} | {{ company.ticker }} | {{ company.market }} | {{ company.segment }} | {{ company.score.total if company.score else 0 }} |
+{% endfor %}
+
+## 公司卡片
+
+{% for company in top_companies %}
+### {{ company.name }} ({{ company.ticker }})
+
+- 市场：{{ company.market }} / {{ company.country }}
+- 链路环节：{{ company.segment }}
+- 入选理由：{{ company.thesis }}
+- 价值错配：{{ company.value_mispricing_thesis }}
+- 产品和公司能力：{{ company.product_strength }}
+- 风险：{{ company.risks | join("；") }}
+- 证据：{{ company.evidence_urls | join("；") }}
+
+{% endfor %}
+
+## 证据与不确定性
+
+{% for evidence in report.evidence %}
+- title: {{ evidence.title }}
+  - url: {{ evidence.url }}
+  - source_type: {{ evidence.source_type }}
+  - published_at: {{ evidence.published_at or "unknown" }}
+  - captured_at: {{ evidence.captured_at or "unknown" }}
+  - quote: {{ evidence.quote or "No quote provided." }}
+  - confidence: {{ evidence.confidence }}
+{% endfor %}
